@@ -340,36 +340,5 @@
     "verName": "wine-9.20",
     "verCode": "1",
     "remoteUrl": "https://github.com/teldommm/Winlator-Contents/raw/refs/heads/main/WINE/wine-9.20.wcp"
-  },
-  {
-    "type": "WOWBox64",
-    "verName": "0.3.9-056999e",
-    "verCode": "1",
-    "remoteUrl": "https://github.com/teldommm/Winlator-Contents/raw/refs/heads/main/WOWBox64/WOWBox64-0.3.9-056999e.wcp"
-  },
-  {
-    "type": "WOWBox64",
-    "verName": "0.4.1",
-    "verCode": "0",
-    "remoteUrl": "https://github.com/teldommm/Winlator-Contents/raw/refs/heads/main/WOWBox64/WOWBox64-0.4.1-fix.wcp"
-  },
-  {
-    "type": "WOWBox64",
-    "verName": "0.3.7-5768989",
-    "verCode": "1",
-    "remoteUrl": "https://github.com/teldommm/Winlator-Contents/raw/refs/heads/main/WOWBox64/WowBox64-0.3.7-5768989.wcp"
-  },
-  {
-    "type": "WOWBox64",
-    "verName": "0.4.4",
-    "verCode": "1",
-    "recommended": true,
-    "remoteUrl": "https://github.com/teldommm/Winlator-Contents/raw/refs/heads/main/WOWBox64/Wowbox64-0.4.4.wcp"
-  },
-  {
-    "type": "WOWBox64",
-    "verName": "0.4.2-dfaabd0",
-    "verCode": "1",
-    "remoteUrl": "https://github.com/teldommm/Winlator-Contents/raw/refs/heads/main/WOWBox64/wowbox64-0.4.2.wcp"
   }
 ]
